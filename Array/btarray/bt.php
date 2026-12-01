@@ -22,7 +22,12 @@
                         'name' => 'Áo dài hiện đại',
                         'price'=> 400000,),                             
     );
-
+    //Thêm, sửa, xóa sp
+    $product['sp5'] = array('img'=>'sp5.png',
+                        'name' => 'Áo dài cách tân',
+                        'price'=> 350000,);
+    // unset($product['SP2']);
+    $product['SP3']['price'] = 320000;
     echo "<div class='product-list'>";
 
     foreach($product as $k => $v){
@@ -35,6 +40,7 @@
 
     echo "</div>";
 
+   
     ?>
     <style>
         body {
