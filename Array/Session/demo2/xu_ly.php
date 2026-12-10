@@ -10,6 +10,8 @@ array_push($_SESSION['array'], array(
     "price" => $price
 ));
 
+array_pop($_SESSION['array']);
+
 // // Quay lại trang giao diện
 header("Location: UI.php");
 exit();
